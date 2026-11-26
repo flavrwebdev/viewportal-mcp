@@ -1,0 +1,48 @@
+{
+  "name": "viewportal-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for responsive QC: your agent checks a page across phones, tablets and desktop browsers in one call and gets a verdict, numbered issues and captures. Launcher for ViewPortal for Mac.",
+  "mcpName": "io.github.flavrwebdev/viewportal",
+  "bin": {
+    "viewportal-mcp": "bin/viewportal-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/launcher.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "responsive",
+    "responsive-design",
+    "screenshots",
+    "webkit",
+    "safari",
+    "firefox",
+    "chromium",
+    "claude-code",
+    "codex",
+    "cursor",
+    "visual-testing",
+    "macos",
+    "mac"
+  ],
+  "homepage": "https://viewport.al/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flavrwebdev/viewportal-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flavrwebdev/viewportal-mcp/issues",
+    "email": "support@flavrapps.com"
+  },
+  "author": "Flavr Web Dev Ltd <support@flavrapps.com> (https://viewport.al)",
+  "license": "MIT"
+}
