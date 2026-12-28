@@ -135,6 +135,7 @@ The launcher runs `viewportal-qc mcp` and passes through standard input, standar
 - [Setup guide and real runs](https://viewport.al/mcp)
 - [How to get Claude Code to check your site on every screen size](https://viewport.al/guides/claude-code-check-every-screen-size)
 - [Guide: MCP servers for testing your site at different screen sizes](https://viewport.al/guides/mcp-server-responsive-testing)
+- [ViewPortal MCP on Glama](https://glama.ai/mcp/servers/flavrwebdev/viewportal-mcp)
 - [Email support](mailto:support@flavrapps.com)
 
 Made by Flavr Web Dev Ltd.
