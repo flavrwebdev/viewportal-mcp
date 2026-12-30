@@ -8,7 +8,7 @@ The MCP server ships inside [ViewPortal for Mac](https://viewport.al/mcp). The `
 
 You need macOS 15 or later and the Mac app. The 7-day free trial starts when you first open the app and includes every MCP tool. No card or account is needed to try it.
 
-After the trial, agent tools require a [ViewPortal subscription](https://viewport.al/subscribe) at **£9 a month or £79 a year** for up to three Macs, including updates. [ViewPortal Pro](https://viewport.al/terms#ios) is a separate purchase for iPhone and iPad.
+After the trial, agent tools require a [ViewPortal licence](https://viewport.al/buy) at **£49 once**, including VAT, for up to three Macs. Pay once. Every future update included. [ViewPortal Pro](https://viewport.al/terms#ios) is a separate purchase for iPhone and iPad.
 
 ## Check a page on phones
 
